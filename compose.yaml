@@ -1,0 +1,6 @@
+services:
+  web:
+    image: ghcr.io/zhouxibin06-sketc/examen-flask:latest
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
